@@ -1,0 +1,17 @@
+html {
+    font-size: 25px;
+}
+body {
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+a {
+    color: rgb(58, 181, 223);
+}
+a:visited {
+    color: rgb(197, 89, 89);
+}
+
+a:hover, a:active {
+    color: lightgreen;
+}
